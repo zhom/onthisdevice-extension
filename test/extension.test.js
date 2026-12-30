@@ -26,10 +26,14 @@ before(async () => {
   const extension = join(folder, "extension");
   await copyExtension("chromium", extension, ["http://localhost/*"]);
   context = await chromium.launchPersistentContext(join(folder, "profile"), {
-    channel: "chromium",
-    ...(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM, channel: undefined } : {}),
-    args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`, "--enable-unsafe-extension-debugging"],
+    ...(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : { channel: "chromium" }),
+    ignoreDefaultArgs: ["--disable-extensions"],
+    args: ["--enable-unsafe-extension-debugging"],
   });
+  // Chrome ignores --load-extension, so the DevTools protocol loads the folder.
+  const cdp = await /** @type {import("playwright").Browser} */ (context.browser()).newBrowserCDPSession();
+  // @ts-expect-error The Extensions domain is not in the public types.
+  await cdp.send("Extensions.loadUnpacked", { path: extension });
   worker = context.serviceWorkers()[0] ?? (await context.waitForEvent("serviceworker"));
   id = new URL(worker.url()).host;
 });
