@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "Clic droit sur une image, un PDF ou un texte pour le compresser, le convertir ou le caviarder sur votre appareil. Sans envoi."
+  },
+  "imageAny": {
+    "message": "Choisir un outil pour cette image"
+  },
+  "imageCompress": {
+    "message": "Compresser cette image"
+  },
+  "imageBackground": {
+    "message": "Supprimer l’arrière-plan"
+  },
+  "imageConvert": {
+    "message": "Convertir dans un autre format"
+  },
+  "imageCensor": {
+    "message": "Masquer des parties de cette image"
+  },
+  "imageRead": {
+    "message": "Lire le texte de cette image"
+  },
+  "linkAny": {
+    "message": "Ouvrir le fichier lié dans un outil"
+  },
+  "selectionRedact": {
+    "message": "Masquer les données personnelles de ce texte"
+  },
+  "screenshot": {
+    "message": "Capturer cette page et la caviarder"
+  },
+  "thisFile": {
+    "message": "Ouvrir ce fichier dans un outil"
+  },
+  "search": {
+    "message": "Rechercher un outil"
+  },
+  "nothing": {
+    "message": "Aucun outil ne contient ces mots."
+  },
+  "offline": {
+    "message": "La liste des outils ne s’est pas chargée. Vérifiez votre connexion."
+  },
+  "accessTitle": {
+    "message": "Autoriser l’accès à $1 ?"
+  },
+  "accessReason": {
+    "message": "Ce site ne laisse pas la page lire le fichier. Avec votre accord, l’extension le lit et le donne à l’outil dans votre navigateur. Il n’est pas envoyé."
+  },
+  "allow": {
+    "message": "Autoriser et ouvrir le fichier"
+  },
+  "cannotRead": {
+    "message": "L’extension ne peut pas lire ceci."
+  },
+  "tooLarge": {
+    "message": "Le fichier dépasse 40 Mo."
+  },
+  "saveFirst": {
+    "message": "Enregistrez le fichier, puis déposez-le sur onthisdevice.com."
+  }
+}

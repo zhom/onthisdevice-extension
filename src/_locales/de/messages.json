@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "Rechtsklick auf Bild, PDF oder Text: auf dem eigenen Gerät komprimieren, umwandeln oder schwärzen. Ohne Upload und Konto."
+  },
+  "imageAny": {
+    "message": "Tool für dieses Bild auswählen"
+  },
+  "imageCompress": {
+    "message": "Bild komprimieren"
+  },
+  "imageBackground": {
+    "message": "Hintergrund entfernen"
+  },
+  "imageConvert": {
+    "message": "In ein anderes Format umwandeln"
+  },
+  "imageCensor": {
+    "message": "Teile des Bildes verdecken"
+  },
+  "imageRead": {
+    "message": "Text im Bild erkennen"
+  },
+  "linkAny": {
+    "message": "Verlinkte Datei in einem Tool öffnen"
+  },
+  "selectionRedact": {
+    "message": "Persönliche Daten im Text schwärzen"
+  },
+  "screenshot": {
+    "message": "Screenshot der Seite schwärzen"
+  },
+  "thisFile": {
+    "message": "Diese Datei in einem Tool öffnen"
+  },
+  "search": {
+    "message": "Tools suchen"
+  },
+  "nothing": {
+    "message": "Kein Tool enthält diese Wörter."
+  },
+  "offline": {
+    "message": "Die Tool-Liste wurde nicht geladen. Prüfen Sie Ihre Verbindung."
+  },
+  "accessTitle": {
+    "message": "Zugriff auf $1 erlauben?"
+  },
+  "accessReason": {
+    "message": "Diese Website lässt die Seite die Datei nicht lesen. Mit Ihrer Erlaubnis liest die Erweiterung sie und gibt sie dem Tool in Ihrem Browser. Sie wird nicht hochgeladen."
+  },
+  "allow": {
+    "message": "Erlauben und Datei öffnen"
+  },
+  "cannotRead": {
+    "message": "Die Erweiterung kann das nicht lesen."
+  },
+  "tooLarge": {
+    "message": "Die Datei ist größer als 40 MB."
+  },
+  "saveFirst": {
+    "message": "Speichern Sie die Datei und ziehen Sie sie auf onthisdevice.com."
+  }
+}

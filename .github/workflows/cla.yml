@@ -1,0 +1,20 @@
+name: CLA
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  cla:
+    name: Contributor License Agreement
+    runs-on: ubuntu-latest
+    if: github.actor != 'dependabot[bot]'
+    steps:
+      - name: The box in the description is ticked
+        run: |
+          jq -r '.pull_request.body // ""' "$GITHUB_EVENT_PATH" | grep -qiE '^- \[x\] I agree to the \[onthisdevice Contributor License Agreement\]' || {
+            echo "Tick the Contributor License Agreement box in the pull request description."
+            exit 1
+          }

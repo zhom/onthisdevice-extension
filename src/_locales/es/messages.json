@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "Haz clic derecho en una imagen, un PDF o un texto para comprimirlo, convertirlo o censurarlo en tu dispositivo. Sin subidas."
+  },
+  "imageAny": {
+    "message": "Elegir una herramienta para esta imagen"
+  },
+  "imageCompress": {
+    "message": "Comprimir esta imagen"
+  },
+  "imageBackground": {
+    "message": "Quitar el fondo"
+  },
+  "imageConvert": {
+    "message": "Convertir a otro formato"
+  },
+  "imageCensor": {
+    "message": "Ocultar partes de esta imagen"
+  },
+  "imageRead": {
+    "message": "Leer el texto de esta imagen"
+  },
+  "linkAny": {
+    "message": "Abrir el archivo enlazado en una herramienta"
+  },
+  "selectionRedact": {
+    "message": "Ocultar datos personales en este texto"
+  },
+  "screenshot": {
+    "message": "Capturar esta página y censurarla"
+  },
+  "thisFile": {
+    "message": "Abrir este archivo en una herramienta"
+  },
+  "search": {
+    "message": "Buscar herramientas"
+  },
+  "nothing": {
+    "message": "Ninguna herramienta tiene estas palabras."
+  },
+  "offline": {
+    "message": "La lista de herramientas no se cargó. Comprueba tu conexión."
+  },
+  "accessTitle": {
+    "message": "¿Permitir el acceso a $1?"
+  },
+  "accessReason": {
+    "message": "Este sitio no deja que la página lea el archivo. Con tu permiso, la extensión lo lee y se lo da a la herramienta en tu navegador. No se sube."
+  },
+  "allow": {
+    "message": "Permitir y abrir el archivo"
+  },
+  "cannotRead": {
+    "message": "La extensión no puede leer esto."
+  },
+  "tooLarge": {
+    "message": "El archivo ocupa más de 40 MB."
+  },
+  "saveFirst": {
+    "message": "Guarda el archivo y suéltalo en onthisdevice.com."
+  }
+}

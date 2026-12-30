@@ -1,0 +1,25 @@
+{
+  "name": "onthisdevice-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser extension: right-click an image, PDF or text to compress, convert or redact it on your own device.",
+  "license": "MIT",
+  "author": "onthisdevice <contact@onthisdevice.com> (https://onthisdevice.com)",
+  "homepage": "https://onthisdevice.com/integrations/browser-extension",
+  "repository": { "type": "git", "url": "git+https://github.com/zhom/onthisdevice-extension.git" },
+  "bugs": "https://github.com/zhom/onthisdevice-extension/issues",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/locales.mjs && node scripts/build.mjs",
+    "types": "tsc -p .",
+    "lint": "npm run build && addons-linter --log-level fatal dist/firefox",
+    "test": "npm run build && node --test --test-timeout=30000 test/*.test.js"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "addons-linter": "^10.18.0",
+    "playwright": "^1.66.1",
+    "selenium-webdriver": "^4.55.0",
+    "typescript": "^7.1.2"
+  }
+}

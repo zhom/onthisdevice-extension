@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>onthisdevice</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body class="popup">
+    <input id="query" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="tools" autofocus />
+    <ul id="tools" role="listbox"></ul>
+    <p id="status" role="status" hidden></p>
+    <div class="actions">
+      <button id="file" type="button" data-text="thisFile" hidden></button>
+      <button id="screenshot" type="button" data-text="screenshot"></button>
+    </div>
+  </body>
+</html>

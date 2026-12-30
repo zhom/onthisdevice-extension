@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "इमेज, PDF या टेक्स्ट पर राइट-क्लिक करें और उसे अपने डिवाइस पर कंप्रेस, कन्वर्ट या रिडैक्ट करें। न अपलोड, न अकाउंट।"
+  },
+  "imageAny": {
+    "message": "इस इमेज के लिए टूल चुनें"
+  },
+  "imageCompress": {
+    "message": "इस इमेज को कंप्रेस करें"
+  },
+  "imageBackground": {
+    "message": "बैकग्राउंड हटाएँ"
+  },
+  "imageConvert": {
+    "message": "दूसरे फ़ॉर्मैट में बदलें"
+  },
+  "imageCensor": {
+    "message": "इस इमेज के हिस्से छिपाएँ"
+  },
+  "imageRead": {
+    "message": "इस इमेज का टेक्स्ट पढ़ें"
+  },
+  "linkAny": {
+    "message": "लिंक की फ़ाइल को टूल में खोलें"
+  },
+  "selectionRedact": {
+    "message": "इस टेक्स्ट से निजी डेटा छिपाएँ"
+  },
+  "screenshot": {
+    "message": "इस पेज का स्क्रीनशॉट लेकर रिडैक्ट करें"
+  },
+  "thisFile": {
+    "message": "इस फ़ाइल को टूल में खोलें"
+  },
+  "search": {
+    "message": "टूल खोजें"
+  },
+  "nothing": {
+    "message": "इन शब्दों वाला कोई टूल नहीं है।"
+  },
+  "offline": {
+    "message": "टूल की सूची लोड नहीं हुई। अपना कनेक्शन जाँचें।"
+  },
+  "accessTitle": {
+    "message": "$1 का एक्सेस दें?"
+  },
+  "accessReason": {
+    "message": "यह साइट पेज को फ़ाइल पढ़ने नहीं देती। आपकी अनुमति से एक्सटेंशन उसे पढ़ता है और आपके ब्राउज़र में टूल को देता है। फ़ाइल अपलोड नहीं होती।"
+  },
+  "allow": {
+    "message": "अनुमति दें और फ़ाइल खोलें"
+  },
+  "cannotRead": {
+    "message": "एक्सटेंशन इसे नहीं पढ़ सकता।"
+  },
+  "tooLarge": {
+    "message": "फ़ाइल 40 MB से बड़ी है।"
+  },
+  "saveFirst": {
+    "message": "फ़ाइल सेव करें, फिर उसे onthisdevice.com पर छोड़ें।"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "Klik kanan gambar, PDF, atau teks untuk mengompres, mengonversi, atau menyensornya di perangkat Anda. Tanpa unggah."
+  },
+  "imageAny": {
+    "message": "Pilih alat untuk gambar ini"
+  },
+  "imageCompress": {
+    "message": "Kompres gambar ini"
+  },
+  "imageBackground": {
+    "message": "Hapus latar belakang"
+  },
+  "imageConvert": {
+    "message": "Konversi ke format lain"
+  },
+  "imageCensor": {
+    "message": "Sembunyikan bagian gambar ini"
+  },
+  "imageRead": {
+    "message": "Baca teks di gambar ini"
+  },
+  "linkAny": {
+    "message": "Buka file tertaut di alat"
+  },
+  "selectionRedact": {
+    "message": "Sembunyikan data pribadi di teks ini"
+  },
+  "screenshot": {
+    "message": "Ambil tangkapan layar halaman ini dan sensor"
+  },
+  "thisFile": {
+    "message": "Buka file ini di alat"
+  },
+  "search": {
+    "message": "Cari alat"
+  },
+  "nothing": {
+    "message": "Tidak ada alat dengan kata-kata ini."
+  },
+  "offline": {
+    "message": "Daftar alat tidak dimuat. Periksa koneksi Anda."
+  },
+  "accessTitle": {
+    "message": "Izinkan akses ke $1?"
+  },
+  "accessReason": {
+    "message": "Situs ini tidak mengizinkan halaman membaca file. Dengan izin Anda, ekstensi membacanya dan memberikannya ke alat di browser Anda. File tidak diunggah."
+  },
+  "allow": {
+    "message": "Izinkan dan buka file"
+  },
+  "cannotRead": {
+    "message": "Ekstensi tidak dapat membacanya."
+  },
+  "tooLarge": {
+    "message": "File lebih besar dari 40 MB."
+  },
+  "saveFirst": {
+    "message": "Simpan file, lalu letakkan di onthisdevice.com."
+  }
+}

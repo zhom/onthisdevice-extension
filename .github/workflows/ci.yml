@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run types
+      - run: npm run lint
+      - run: npx playwright install --with-deps chromium
+      - name: Tests in Chromium and Firefox
+        run: FIREFOX="$(readlink -f "$(command -v firefox)")" GECKODRIVER="$GECKOWEBDRIVER/geckodriver" npm test
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages
+          path: dist/*.zip

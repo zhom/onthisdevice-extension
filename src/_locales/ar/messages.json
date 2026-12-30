@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "انقر بالزر الأيمن على صورة أو ملف PDF أو نص لضغطه أو تحويله أو حجب بياناته على جهازك. من دون رفع ومن دون حساب."
+  },
+  "imageAny": {
+    "message": "اختيار أداة لهذه الصورة"
+  },
+  "imageCompress": {
+    "message": "ضغط هذه الصورة"
+  },
+  "imageBackground": {
+    "message": "إزالة الخلفية"
+  },
+  "imageConvert": {
+    "message": "التحويل إلى صيغة أخرى"
+  },
+  "imageCensor": {
+    "message": "إخفاء أجزاء من هذه الصورة"
+  },
+  "imageRead": {
+    "message": "قراءة النص في هذه الصورة"
+  },
+  "linkAny": {
+    "message": "فتح الملف المرتبط في أداة"
+  },
+  "selectionRedact": {
+    "message": "إخفاء البيانات الشخصية في هذا النص"
+  },
+  "screenshot": {
+    "message": "التقاط لقطة لهذه الصفحة وحجب بياناتها"
+  },
+  "thisFile": {
+    "message": "فتح هذا الملف في أداة"
+  },
+  "search": {
+    "message": "البحث عن أداة"
+  },
+  "nothing": {
+    "message": "لا توجد أداة بهذه الكلمات."
+  },
+  "offline": {
+    "message": "لم يتم تحميل قائمة الأدوات. تحقق من الاتصال."
+  },
+  "accessTitle": {
+    "message": "هل تسمح بالوصول إلى $1؟"
+  },
+  "accessReason": {
+    "message": "لا يسمح هذا الموقع للصفحة بقراءة الملف. بإذنك، تقرؤه الإضافة وتعطيه للأداة داخل متصفحك. لا يتم رفعه."
+  },
+  "allow": {
+    "message": "السماح وفتح الملف"
+  },
+  "cannotRead": {
+    "message": "لا يمكن للإضافة قراءة هذا."
+  },
+  "tooLarge": {
+    "message": "حجم الملف أكبر من 40 ميغابايت."
+  },
+  "saveFirst": {
+    "message": "احفظ الملف ثم أفلته في onthisdevice.com."
+  }
+}

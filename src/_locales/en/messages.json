@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "Right-click an image, PDF or text to compress, convert or redact it on your own device. No upload, no account."
+  },
+  "imageAny": {
+    "message": "Choose a tool for this image"
+  },
+  "imageCompress": {
+    "message": "Compress this image"
+  },
+  "imageBackground": {
+    "message": "Remove the background"
+  },
+  "imageConvert": {
+    "message": "Convert to another format"
+  },
+  "imageCensor": {
+    "message": "Hide parts of this image"
+  },
+  "imageRead": {
+    "message": "Read the text in this image"
+  },
+  "linkAny": {
+    "message": "Open the linked file in a tool"
+  },
+  "selectionRedact": {
+    "message": "Hide personal data in this text"
+  },
+  "screenshot": {
+    "message": "Screenshot this page and redact it"
+  },
+  "thisFile": {
+    "message": "Open this file in a tool"
+  },
+  "search": {
+    "message": "Search tools"
+  },
+  "nothing": {
+    "message": "No tool has these words."
+  },
+  "offline": {
+    "message": "The list of tools did not load. Check your connection."
+  },
+  "accessTitle": {
+    "message": "Allow access to $1?"
+  },
+  "accessReason": {
+    "message": "This site does not let the page read the file. With your permission, the extension reads it and gives it to the tool in your browser. It is not uploaded."
+  },
+  "allow": {
+    "message": "Allow and open the file"
+  },
+  "cannotRead": {
+    "message": "The extension cannot read this."
+  },
+  "tooLarge": {
+    "message": "The file is larger than 40 MB."
+  },
+  "saveFirst": {
+    "message": "Save the file, then drop it on onthisdevice.com."
+  }
+}

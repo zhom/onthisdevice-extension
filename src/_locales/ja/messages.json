@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "画像、PDF、テキストを右クリックして、お使いのデバイス上で圧縮、変換、墨消し。アップロードもアカウントも不要です。"
+  },
+  "imageAny": {
+    "message": "この画像に使うツールを選択"
+  },
+  "imageCompress": {
+    "message": "この画像を圧縮"
+  },
+  "imageBackground": {
+    "message": "背景を削除"
+  },
+  "imageConvert": {
+    "message": "別の形式に変換"
+  },
+  "imageCensor": {
+    "message": "この画像の一部を隠す"
+  },
+  "imageRead": {
+    "message": "この画像の文字を読み取る"
+  },
+  "linkAny": {
+    "message": "リンク先のファイルをツールで開く"
+  },
+  "selectionRedact": {
+    "message": "このテキストの個人情報を隠す"
+  },
+  "screenshot": {
+    "message": "このページを撮影して墨消し"
+  },
+  "thisFile": {
+    "message": "このファイルをツールで開く"
+  },
+  "search": {
+    "message": "ツールを検索"
+  },
+  "nothing": {
+    "message": "この語句に合うツールはありません。"
+  },
+  "offline": {
+    "message": "ツールの一覧を読み込めませんでした。接続を確認してください。"
+  },
+  "accessTitle": {
+    "message": "$1 へのアクセスを許可しますか？"
+  },
+  "accessReason": {
+    "message": "このサイトでは、ページからファイルを読み取れません。許可すると、拡張機能がファイルを読み取り、ブラウザ内のツールに渡します。アップロードはされません。"
+  },
+  "allow": {
+    "message": "許可してファイルを開く"
+  },
+  "cannotRead": {
+    "message": "拡張機能はこれを読み取れません。"
+  },
+  "tooLarge": {
+    "message": "ファイルが 40 MB を超えています。"
+  },
+  "saveFirst": {
+    "message": "ファイルを保存してから、onthisdevice.com にドロップしてください。"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": {
+    "message": "onthisdevice: file tools without upload"
+  },
+  "title": {
+    "message": "onthisdevice"
+  },
+  "description": {
+    "message": "右键点击图片、PDF 或文本，在你自己的设备上压缩、转换或遮盖。无需上传，无需账户。"
+  },
+  "imageAny": {
+    "message": "为此图片选择工具"
+  },
+  "imageCompress": {
+    "message": "压缩此图片"
+  },
+  "imageBackground": {
+    "message": "移除背景"
+  },
+  "imageConvert": {
+    "message": "转换为其他格式"
+  },
+  "imageCensor": {
+    "message": "遮盖此图片的部分内容"
+  },
+  "imageRead": {
+    "message": "识别此图片中的文字"
+  },
+  "linkAny": {
+    "message": "在工具中打开链接的文件"
+  },
+  "selectionRedact": {
+    "message": "遮盖此文本中的个人数据"
+  },
+  "screenshot": {
+    "message": "截取此页面并遮盖"
+  },
+  "thisFile": {
+    "message": "在工具中打开此文件"
+  },
+  "search": {
+    "message": "搜索工具"
+  },
+  "nothing": {
+    "message": "没有包含这些词的工具。"
+  },
+  "offline": {
+    "message": "工具列表未能加载。请检查网络连接。"
+  },
+  "accessTitle": {
+    "message": "允许访问 $1？"
+  },
+  "accessReason": {
+    "message": "此网站不允许页面读取该文件。经你允许后，扩展会读取文件并交给浏览器中的工具。文件不会上传。"
+  },
+  "allow": {
+    "message": "允许并打开文件"
+  },
+  "cannotRead": {
+    "message": "扩展无法读取此内容。"
+  },
+  "tooLarge": {
+    "message": "文件大于 40 MB。"
+  },
+  "saveFirst": {
+    "message": "先保存文件，再将其拖放到 onthisdevice.com。"
+  }
+}
