@@ -19,11 +19,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1
       - run: npm run types
       - run: npm run lint
-      - run: npx playwright install --with-deps chromium
-      - name: Tests in Chromium and Firefox
-        run: FIREFOX="$(readlink -f "$(command -v firefox)")" GECKODRIVER="$GECKOWEBDRIVER/geckodriver" npm test
+      # The runner has both browsers.
+      - name: Tests in Chrome and Firefox
+        run: CHROMIUM="$(command -v google-chrome)" FIREFOX="$(readlink -f "$(command -v firefox)")" GECKODRIVER="$GECKOWEBDRIVER/geckodriver" npm test
       - uses: actions/upload-artifact@v7
         with:
           name: packages
