@@ -45,7 +45,7 @@ Notes for the reviewer:
 
 Submit "On this site". Platform: Firefox (not Android). Tools that process the code: no. Categories: Photos, Music & Videos; Privacy & Security. License MIT. Privacy policy: the text of `PRIVACY.md`.
 
-## Chrome Web Store (5 USD once, needs the owner)
+## Form texts for Chromium stores
 
 Category: Tools. Single purpose:
 
